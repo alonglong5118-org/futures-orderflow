@@ -87,7 +87,7 @@ jobs:
           syft-version: v1.12.0
 
       - name: Install Grype
-        uses: anchore/scan-action/download-grype@64a33b277ea7a1215a3c142735a1091341939ff5  # v4
+        uses: anchore/scan-action/download-grype@11983a512817154c80a9db660c1a184be7513ed6  # v7.4.3
         with:
           grype-version: v0.82.0
 
